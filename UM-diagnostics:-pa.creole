@@ -1,1 +1,16 @@
 |**PP#** |  **variable name**  |  **long name** | **dims** | **units** |
+| 1 | cvrain | CONVECTIVE RAINFALL RATE     KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 2 | precip | TOTAL PRECIPITATION RATE     KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 3 | omega | UPDRAUGHT MASS FLUX (Pa/s) | (52, 144, 192) | Pa s-1 |
+| 4 | field318 | U INCREMENT MS-2 ( P GRID) | (52, 144, 192) | m s-1 |
+| 5 | field319 | V INCREMENT MS-2         ( P GRID) | (52, 144, 192) | m s-1 |
+| 6 | field1598 | SHALLOW CONVECTION INDICATOR | (144, 192) |  |
+| 7 | field1934 | MID LEVEL CONVECTION INDICATOR | (144, 192) |  |
+| 8 | sm | SOIL MOISTURE CONTENT | (144, 192) | kg m-2 |
+| 9 | field1902 | RIVER WATER STORAGE               KG | (180, 360) | kg |
+| 10 | u | U COMPNT OF WIND ON P LEV/UV GRID | (2, 145, 192) | m s-1 |
+| 11 | v | V COMPNT OF WIND ON P LEV/UV GRID | (2, 145, 192) | m s-1 |
+| 12 | psag | HEAVYSIDE FN ON P LEV/UV GRID | (2, 145, 192) | 0-1 |
+| 13 | temp | SURFACE TEMPERATURE AFTER TIMESTEP | (144, 192) | K |
+| 14 | iceconc | FRAC OF SEA ICE IN SEA AFTER TSTEP | (144, 192) | 0-1 |
+| 15 | icedepth | SEA ICE DEPTH (MEAN OVER ICE)      M | (144, 192) | m |
