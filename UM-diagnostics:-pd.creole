@@ -1,1 +1,42 @@
 |**PP#** |  **variable name**  |  **long name** | **dims** | **units** |
+| 1 | solar | NET DN SW RAD FLUX:OPEN SEA:SEA MEAN | (144, 192) | W m-2 |
+| 2 | field208 | CLEAR-SKY (II) DOWN SURFACE SW FLUX | (144, 192) | W m-2 |
+| 3 | field207 | CLEAR-SKY (II) UP SURFACE SW FLUX | (144, 192) | W m-2 |
+| 4 | field203 | TOTAL DOWNWARD SURFACE SW FLUX | (144, 192) | W m-2 |
+| 5 | solar | NET DN SW O SEA FLX BLW 690NM:SEA MN | (144, 192) | W m-2 |
+| 6 | longwave | NET DOWN SURFACE LW RAD FLUX | (144, 192) | W m-2 |
+| 7 | longwave | NET DN LW RAD FLUX:OPEN SEA:SEA MEAN | (144, 192) | W m-2 |
+| 8 | field30 | TOTAL CLOUD AMOUNT IN LW RADIATION | (144, 192) | 0-1 |
+| 9 | ilr | DOWNWARD LW RAD FLUX: SURFACE | (144, 192) | W m-2 |
+| 10 | csilr | CLEAR-SKY (II) DOWN SURFACE LW FLUX | (144, 192) | W m-2 |
+| 11 | sh | SURFACE SENSIBLE  HEAT FLUX     W/M2 | (144, 192) | W m-2 |
+| 12 | u | 10 METRE WIND U-COMP         B GRID | (145, 192) | m s-1 |
+| 13 | v | 10 METRE WIND V-COMP         B GRID | (145, 192) | m s-1 |
+| 14 | wind | 10 METRE WIND SPEED ON B GRID | (145, 192) | m s-1 |
+| 15 | sh | SFC SH FLX FROM OPEN SEA:SEA MN W/M2 | (144, 192) | W m-2 |
+| 16 | lh | SURFACE LATENT HEAT FLUX        W/M2 | (144, 192) | W m-2 |
+| 17 | temp | TEMPERATURE AT 1.5M | (144, 192) | K |
+| 18 | temp | TEMPERATURE AT 1.5M | (144, 192) | K |
+| 19 | temp | TEMPERATURE AT 1.5M | (144, 192) | K |
+| 20 | q | SPECIFIC HUMIDITY  AT 1.5M | (144, 192) | kg kg-1 |
+| 21 | rh | RELATIVE HUMIDITY AT 1.5M | (144, 192) |  |
+| 22 | field1517 | CANOPY EVAPORATION ON TILES | (9, 144, 192) | kg m-2 s-1 |
+| 23 | field1526 | EVAP FROM SOIL SURF : RATE   KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 24 | field1527 | EVAP FROM CANOPY : RATE      KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 25 | field1534 | TURBULENT MIXING HT AFTER B.LAYER m | (144, 192) | m |
+| 26 | field1535 | STABLE BL INDICATOR | (144, 192) |  |
+| 27 | field1537 | WELL_MIXED BL INDICATOR | (144, 192) |  |
+| 28 | field1539 | DECOUPLED SC. OVER CU. INDICATOR | (144, 192) |  |
+| 29 | field1540 | CUMULUS-CAPPED BL INDICATOR | (144, 192) |  |
+| 30 | olr | TOA OUTGOING LW RAD AFTER B.LAYER | (144, 192) | W m-2 |
+| 31 | field1810 | 10 METRE NEUTRAL WIND U-COMP B GRID | (145, 192) | m s-1 |
+| 32 | field1811 | 10 METRE NEUTRAL WIND V-COMP B GRID | (145, 192) | m s-1 |
+| 33 | field1812 | 10 METRE NEUTRAL WIND SPEED B GRID | (145, 192) | m s-1 |
+| 34 | field1812 | 10 METRE NEUTRAL WIND SPEED B GRID | (145, 192) | m s-1 |
+| 35 | field1934 | MID LEVEL CONVECTION INDICATOR | (144, 192) |  |
+| 36 | snowdepth | SNOW MASS AFTER HYDROLOGY      KG/M2 | (144, 192) | kg m-2 |
+| 37 | field271 | CANOPY WATER CONTENT | (144, 192) | kg m-2 |
+| 38 | sm | SOIL MOISTURE CONTENT IN A LAYER | (4, 144, 192) | kg m-2 |
+| 39 | p | PRESSURE AT MEAN SEA LEVEL | (144, 192) | Pa |
+| 40 | p | PRESSURE AT RHO LEVELS AFTER TS | (52, 144, 192) | Pa |
+| 41 | p | PRESSURE AT THETA LEVELS AFTER TS | (52, 144, 192) | Pa |
