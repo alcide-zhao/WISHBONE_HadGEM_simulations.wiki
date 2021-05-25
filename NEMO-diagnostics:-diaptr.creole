@@ -1,0 +1,105 @@
+|** variable name** |**  standard_name **|** Units** |
+| hfbasin_atlantic | northward_ocean_heat_transport_atlantic | PW |
+| hfbasin_global | northward_ocean_heat_transport_global | PW |
+| hfbasin_indian | northward_ocean_heat_transport_indian | PW |
+| hfbasin_indopacific | northward_ocean_heat_transport_indopacific | PW |
+| hfbasin_pacific | northward_ocean_heat_transport_pacific | PW |
+| hfbasinpadv_atlantic | heat_transport_due_to_parameterized_eddy_advection_atlantic | PW |
+| hfbasinpadv_global | heat_transport_due_to_parameterized_eddy_advection_global | PW |
+| hfbasinpadv_indian | heat_transport_due_to_parameterized_eddy_advection_indian | PW |
+| hfbasinpadv_indopacific | heat_transport_due_to_parameterized_eddy_advection_indopacific | PW |
+| hfbasinpadv_pacific | heat_transport_due_to_parameterized_eddy_advection_pacific | PW |
+| hfbasinpmadv_atlantic | heat_transport_due_to_parameterized_mesoscale_eddy_advection_atlantic | PW |
+| hfbasinpmadv_global | heat_transport_due_to_parameterized_mesoscale_eddy_advection_global | PW |
+| hfbasinpmadv_indian | heat_transport_due_to_parameterized_mesoscale_eddy_advection_indian | PW |
+| hfbasinpmadv_indopacific | heat_transport_due_to_parameterized_mesoscale_eddy_advection_indopacific | PW |
+| hfbasinpmadv_pacific | heat_transport_due_to_parameterized_mesoscale_eddy_advection_pacific | PW |
+| hfbasinpmdiff_atlantic | northward_ocean_heat_transport_due_to_parameterized_mesoscale_diffusion_atlantic | PW |
+| hfbasinpmdiff_global | northward_ocean_heat_transport_due_to_parameterized_mesoscale_diffusion_global | PW |
+| hfbasinpmdiff_indian | northward_ocean_heat_transport_due_to_parameterized_mesoscale_diffusion_indian | PW |
+| hfbasinpmdiff_indopacific | northward_ocean_heat_transport_due_to_parameterized_mesoscale_diffusion_indopacific | PW |
+| hfbasinpmdiff_pacific | northward_ocean_heat_transport_due_to_parameterized_mesoscale_diffusion_pacific | PW |
+| hfovbaro | barotropic_heat_transport | PW |
+| hfovbaro_atlantic | barotropic_heat_transport_atlantic | PW |
+| hfovbaro_indian | barotropic_heat_transport_indian | PW |
+| hfovbaro_ipc | barotropic_heat_transport_indopacific | PW |
+| hfovbaro_pacific | barotropic_heat_transport_pacific | PW |
+| hfovgyre_atlantic | gyre_heat_transport_atlantic | PW |
+| hfovgyre_global | gyre_heat_transport_global | PW |
+| hfovgyre_indian | gyre_heat_transport_indian | PW |
+| hfovgyre_indopacific | gyre_heat_transport_indopacific | PW |
+| hfovgyre_pacific | gyre_heat_transport_pacific | PW |
+| hfovovrt_atlantic | overturning_heat_transport_atlantic | PW |
+| hfovovrt_global | overturning_heat_transport_global | PW |
+| hfovovrt_indian | overturning_heat_transport_indian | PW |
+| hfovovrt_indopacific | overturning_heat_transport_indopacific | PW |
+| hfovovrt_pacific | overturning_heat_transport_pacific | PW |
+| sltbasin_atlantic | northward_ocean_salt_transport_atlantic | kg s-1 |
+| sltbasin_global | northward_ocean_salt_transport_global | kg s-1 |
+| sltbasin_indian | northward_ocean_salt_transport_indian | kg s-1 |
+| sltbasin_indopacific | northward_ocean_salt_transport_indopacific | kg s-1 |
+| sltbasin_pacific | northward_ocean_salt_transport_pacific | kg s-1 |
+| sltbasinpadv_atlantic | salt_transport_due_to_parameterized_eddy_advection_atlantic | kg s-1 |
+| sltbasinpadv_global | salt_transport_due_to_parameterized_eddy_advection_global | kg s-1 |
+| sltbasinpadv_indian | salt_transport_due_to_parameterized_eddy_advection_indian | kg s-1 |
+| sltbasinpadv_indopacific | salt_transport_due_to_parameterized_eddy_advection_indopacific | kg s-1 |
+| sltbasinpadv_pacific | salt_transport_due_to_parameterized_eddy_advection_pacific | kg s-1 |
+| sltbasinpmadv_atlantic | salt_transport_due_to_parameterized_mesoscale_eddy_advection_atlantic | kg s-1 |
+| sltbasinpmadv_global | salt_transport_due_to_parameterized_mesoscale_eddy_advection_global | kg s-1 |
+| sltbasinpmadv_indian | salt_transport_due_to_parameterized_mesoscale_eddy_advection_indian | kg s-1 |
+| sltbasinpmadv_indopacific | salt_transport_due_to_parameterized_mesoscale_eddy_advection_indopacific | kg s-1 |
+| sltbasinpmadv_pacific | salt_transport_due_to_parameterized_mesoscale_eddy_advection_pacific | kg s-1 |
+| sltbasinpmdiff_atlantic | northward_ocean_salt_transport_due_to_parameterized_mesoscale_diffusion_atlantic | kg s-1 |
+| sltbasinpmdiff_global | northward_ocean_salt_transport_due_to_parameterized_mesoscale_diffusion_global | kg s-1 |
+| sltbasinpmdiff_indian | northward_ocean_salt_transport_due_to_parameterized_mesoscale_diffusion_indian | kg s-1 |
+| sltbasinpmdiff_indopacific | northward_ocean_salt_transport_due_to_parameterized_mesoscale_diffusion_indopacific | kg s-1 |
+| sltbasinpmdiff_pacific | northward_ocean_salt_transport_due_to_parameterized_mesoscale_diffusion_pacific | kg s-1 |
+| sltovbaro | barotropic_salt_transport | Giga g/s |
+| sltovbaro_atlantic | barotropic_salt_transport_atlantic | Giga g/s |
+| sltovbaro_indian | barotropic_salt_transport_indian | Giga g/s |
+| sltovbaro_ipc | barotropic_salt_transport_indopacific | Giga g/s |
+| sltovbaro_pacific | barotropic_salt_transport_pacific | Giga g/s |
+| sltovgyre_atlantic | gyre_salt_transport_atlantic | kg s-1 |
+| sltovgyre_global | gyre_salt_transport_global | kg s-1 |
+| sltovgyre_indian | gyre_salt_transport_indian | kg s-1 |
+| sltovgyre_indopacific | gyre_salt_transport_indopacific | kg s-1 |
+| sltovgyre_pacific | gyre_salt_transport_pacific | kg s-1 |
+| sltovovrt_atlantic | overturning_salt_transport_atlantic | kg s-1 |
+| sltovovrt_global | overturning_salt_transport_global | kg s-1 |
+| sltovovrt_indopacific | overturning_salt_transport_indopacific | kg s-1 |
+| sltovovrt_pacific | overturning_salt_transport_pacific | kg s-1 |
+| sophtadv | advective_heat_transport | PW |
+| sophtadv_atlantic | advective_heat_transport_atlantic | PW |
+| sophtadv_indian | advective_heat_transport_indian | PW |
+| sophtadv_ipc | advective_heat_transport_indopacific | PW |
+| sophtadv_pacific | advective_heat_transport_pacific | PW |
+| sopstadv | advective_salt_transport | Giga g/s |
+| sopstadv_atlantic | advective_salt_transport_atlantic | Giga g/s |
+| sopstadv_indian | advective_salt_transport_indian | Giga g/s |
+| sopstadv_ipc | advective_salt_transport_indopacific | Giga g/s |
+| sopstadv_pacific | advective_salt_transport_pacific | Giga g/s |
+| zomsfatl | meridional_streamfunction_atlantic | Sv |
+| zomsfeivatl | eddy_induced_meridional_streamfunction_atlantic | Sv |
+| zomsfeivglo | eddy_induced_meridional_streamfunction_global | Sv |
+| zomsfeivind | eddy_induced_meridional_streamfunction_indian | Sv |
+| zomsfeivipc | eddy_induced_meridional_streamfunction_indian_pacific | Sv |
+| zomsfeivpac | eddy_induced_meridional_streamfunction_pacific | Sv |
+| zomsfglo | meridional_streamfunction_global | Sv |
+| zomsfind | meridional_streamfunction_indian | Sv |
+| zomsfipc | meridional_streamfunction_indian_pacific | Sv |
+| zomsfpac | meridional_streamfunction_pacific | Sv |
+| zosalatl | zonal_mean_salinity_atlantic | 0.001 |
+| zosalglo | zonal_mean_salinity_global | 0.001 |
+| zosalind | zonal_mean_salinity_indian | 0.001 |
+| zosalipc | zonal_mean_salinity_indian_pacific | 0.001 |
+| zosalpac | zonal_mean_salinity_pacific | 0.001 |
+| zosrfatl | zonal_mean_surface_atlantic | m2 |
+| zosrfglo | zonal_mean_surface_global | m2 |
+| zosrfind | zonal_mean_surface_indian | m2 |
+| zosrfipc | zonal_mean_surface_indian_pacific | m2 |
+| zosrfpac | zonal_mean_surface_pacific | m2 |
+| zotematl | zonal_mean_temperature_atlantic | degree_C |
+| zotemglo | zonal_mean_temperature_global | degree_C |
+| zotemind | zonal_mean_temperature_indian | degree_C |
+| zotemipc | zonal_mean_temperature_indian_pacific | degree_C |
+| zotempac | zonal_mean_temperature_pacific | degree_C |
