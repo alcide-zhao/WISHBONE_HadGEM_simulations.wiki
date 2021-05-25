@@ -1,0 +1,6 @@
+|**PP#** |  **variable name**  |  **long name**  | **units** |
+| 1 | p | PRESSURE AT MEAN SEA LEVEL | Pa |
+| 2 | u | U COMPNT OF WIND ON P LEV/UV GRID | m s-1 |
+| 3 | v | V COMPNT OF WIND ON P LEV/UV GRID | m s-1 |
+| 4 | ht | GEOPOTENTIAL HEIGHT ON P LEV/UV GRID | m |
+| 5 | psag | HEAVYSIDE FN ON P LEV/UV GRID | 0-1 |
