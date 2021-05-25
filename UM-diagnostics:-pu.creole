@@ -1,4 +1,4 @@
-|**PP#** |  **variable name**  |  **long name** | **dims** | | **units** |
+|**PP#** |  **variable name**  |  **long name** | **dims** | **units** |
 | 1 | unspecified | TEMPERATURE       INCR: swrad scheme | (85, 144, 192) |  |
 | 2 | unspecified | SPECIFIC HUMIDITY INCR: swrad scheme | (85, 144, 192) |  |
 | 3 | csswhr | CLEAR-SKY SW HEATING RATES | (85, 144, 192) | K s-1 |
