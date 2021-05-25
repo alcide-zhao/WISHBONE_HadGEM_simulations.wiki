@@ -1,16 +1,1 @@
-|**PP#** |  **variable name**  |  **long name**  | **units** |
-| 1 | cvrain | CONVECTIVE RAINFALL RATE     KG/M2/S | kg m-2 s-1 |
-| 2 | precip | TOTAL PRECIPITATION RATE     KG/M2/S | kg m-2 s-1 |
-| 3 | omega | UPDRAUGHT MASS FLUX (Pa/s) | Pa s-1 |
-| 4 | field318 | U INCREMENT MS-2 ( P GRID) | m s-1 |
-| 5 | field319 | V INCREMENT MS-2         ( P GRID) | m s-1 |
-| 6 | field1598 | SHALLOW CONVECTION INDICATOR |  |
-| 7 | field1934 | MID LEVEL CONVECTION INDICATOR |  |
-| 8 | sm | SOIL MOISTURE CONTENT | kg m-2 |
-| 9 | field1902 | RIVER WATER STORAGE               KG | kg |
-| 10 | u | U COMPNT OF WIND ON P LEV/UV GRID | m s-1 |
-| 11 | v | V COMPNT OF WIND ON P LEV/UV GRID | m s-1 |
-| 12 | psag | HEAVYSIDE FN ON P LEV/UV GRID | 0-1 |
-| 13 | temp | SURFACE TEMPERATURE AFTER TIMESTEP | K |
-| 14 | iceconc | FRAC OF SEA ICE IN SEA AFTER TSTEP | 0-1 |
-| 15 | icedepth | SEA ICE DEPTH (MEAN OVER ICE)      M | m |
+|**PP#** |  **variable name**  |  **long name** | **dims** | **units** |
