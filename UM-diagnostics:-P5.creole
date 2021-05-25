@@ -1,3 +1,4 @@
+|**PP#** |  **variable name**  |  **long name**  | **units** |
 | 1  |  field200  |  INCOMING SW RAD FLUX (TOA): ALL TSS  |  W m-2 |
 | 2  |  field201  |  OUTGOING SW RAD FLUX (TOA)  |  W m-2 |
 | 3  |  field207  |  CLEAR-SKY (II) UPWARD SW FLUX (TOA)  |  W m-2 |
