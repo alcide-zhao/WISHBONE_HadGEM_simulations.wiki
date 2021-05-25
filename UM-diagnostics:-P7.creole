@@ -14,12 +14,12 @@
 | 13 | u | U COMPNT OF WIND ON P LEV/UV GRID | (2, 145, 192) | m s-1 |
 | 14 | v | V COMPNT OF WIND ON P LEV/UV GRID | (17, 145, 192) | m s-1 |
 | 15 | v | V COMPNT OF WIND ON P LEV/UV GRID | (2, 145, 192) | m s-1 |
-| 16 | temp | TEMPERATURE ON P LEV/T GRID        | | (17, 144, 192) | K |
-| 17 | q | SPECIFIC HUMIDITY ON P LEV/T GRID  | | (17, 144, 192) | kg kg-1 |
-| 18 | q | SPECIFIC HUMIDITY ON P LEV/T GRID  | | (4, 144, 192) | kg kg-1 |
-| 19 | ht | GEOPOTENTIAL HEIGHT ON P LEV/T GRID| | (17, 144, 192) | m |
-| 20 | ht | GEOPOTENTIAL HEIGHT ON P LEV/T GRID| | (144, 192) | m |
-| 21 | omega | OMEGA ON P LEV/T GRID              | | (4, 144, 192) | Pa s-1 |
-| 22 | psag | HEAVYSIDE FN ON P LEV/T GRID       | | (144, 192) | 0-1 |
+| 16 | temp | TEMPERATURE ON P LEV/T GRID        | (17, 144, 192) | K |
+| 17 | q | SPECIFIC HUMIDITY ON P LEV/T GRID  | (17, 144, 192) | kg kg-1 |
+| 18 | q | SPECIFIC HUMIDITY ON P LEV/T GRID  | (4, 144, 192) | kg kg-1 |
+| 19 | ht | GEOPOTENTIAL HEIGHT ON P LEV/T GRID| (17, 144, 192) | m |
+| 20 | ht | GEOPOTENTIAL HEIGHT ON P LEV/T GRID| (144, 192) | m |
+| 21 | omega | OMEGA ON P LEV/T GRID              | (4, 144, 192) | Pa s-1 |
+| 22 | psag | HEAVYSIDE FN ON P LEV/T GRID       | (144, 192) | 0-1 |
 | 23 | rvor | VORTICITY 850 | (145, 192) | s-1 |
 | 24 | ht | OROGRAPHY (/STRAT LOWER BC) | (144, 192) | m |
