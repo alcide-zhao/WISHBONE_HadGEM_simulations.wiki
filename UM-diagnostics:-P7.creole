@@ -1,0 +1,25 @@
+|**PP#** |  **variable name**  |  **long name**  | **units** |
+| 1 | u | 10 METRE WIND U-COMP | m s-1 |
+| 2 | v | 10 METRE WIND V-COMP | m s-1 |
+| 3 | v | 10 METRE WIND V-COMP | m s-1 |
+| 4 | field183 | 10 METRE WIND SPEED ON C GRID |  |
+| 5 | temp | TEMPERATURE AT 1.5M | K |
+| 6 | rh | RELATIVE HUMIDITY AT 1.5M |  |
+| 7 | field1534 | TURBULENT MIXING HT AFTER B.LAYER m | m |
+| 8 | field1694 | WIND GUST | m s-1 |
+| 9 | precip | TOTAL PRECIPITATION RATE     KG/M2/S | kg m-2 s-1 |
+| 10 | p | PRESSURE AT MEAN SEA LEVEL | Pa |
+| 11 | p | PRESSURE AT MEAN SEA LEVEL | Pa |
+| 12 | u | U COMPNT OF WIND ON P LEV/UV GRID | m s-1 |
+| 13 | u | U COMPNT OF WIND ON P LEV/UV GRID | m s-1 |
+| 14 | v | V COMPNT OF WIND ON P LEV/UV GRID | m s-1 |
+| 15 | v | V COMPNT OF WIND ON P LEV/UV GRID | m s-1 |
+| 16 | temp | TEMPERATURE ON P LEV/T GRID        | K |
+| 17 | q | SPECIFIC HUMIDITY ON P LEV/T GRID  | kg kg-1 |
+| 18 | q | SPECIFIC HUMIDITY ON P LEV/T GRID  | kg kg-1 |
+| 19 | ht | GEOPOTENTIAL HEIGHT ON P LEV/T GRID| m |
+| 20 | ht | GEOPOTENTIAL HEIGHT ON P LEV/T GRID| m |
+| 21 | omega | OMEGA ON P LEV/T GRID              | Pa s-1 |
+| 22 | psag | HEAVYSIDE FN ON P LEV/T GRID       | 0-1 |
+| 23 | rvor | VORTICITY 850 | s-1 |
+| 24 | ht | OROGRAPHY (/STRAT LOWER BC) | m |
