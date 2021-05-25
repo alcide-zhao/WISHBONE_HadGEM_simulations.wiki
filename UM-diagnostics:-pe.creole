@@ -1,1 +1,10 @@
 |**PP#** |  **variable name**  |  **long name** | **dims** | **units** |
+| 1 | u | U COMPNT OF WIND ON P LEV/UV GRID | (17, 145, 192) | m s-1 |
+| 2 | v | V COMPNT OF WIND ON P LEV/UV GRID | (17, 145, 192) | m s-1 |
+| 3 | temp | TEMPERATURE ON P LEV/UV GRID | (17, 145, 192) | K |
+| 4 | q | SPECIFIC HUMIDITY ON P LEV/UV GRID | (17, 145, 192) | kg kg-1 |
+| 5 | omega | OMEGA ON P LEV/UV GRID | (17, 145, 192) | Pa s-1 |
+| 6 | unspecified | UQ ON P LEV/UV GRID | (17, 145, 192) |  |
+| 7 | unspecified | VQ ON P LEV/UV GRID | (17, 145, 192) |  |
+| 8 | unspecified | QOM ON P LEV/UV GRID | (17, 145, 192) |  |
+| 9 | psag | HEAVYSIDE FN ON P LEV/UV GRID | (17, 145, 192) | 0-1 |
