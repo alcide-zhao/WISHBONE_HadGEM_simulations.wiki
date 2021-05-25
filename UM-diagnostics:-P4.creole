@@ -1,1 +1,160 @@
 |**PP#** |  **variable name**  |  **long name** | **dims** | **units** |
+| 1 | field1464 | DROPLET NUMBER CONC * LYR CLOUD WGT | (85, 144, 192) |  |
+| 2 | field1468 | 2-D RE DISTRIBUTION * 2-D RE WEIGHT | (144, 192) |  |
+| 3 | field1469 | WEIGHT FOR 2-D RE DISTRIBUTION | (144, 192) |  |
+| 4 | unspecified | CLEAN-AIR UPWARD SW FLUX ON LEVELS | (86, 144, 192) |  |
+| 5 | unspecified | CLEAR-CLEAN UPWARD SW FLUX ON LEVELS | (86, 144, 192) |  |
+| 6 | olr | OUTGOING LW RAD FLUX (TOA) | (144, 192) | W m-2 |
+| 7 | unspecified | AITKEN (SOLUBLE) ABS OPTICAL DEPTH | (6, 144, 192) |  |
+| 8 | unspecified | ACCUM (SOLUBLE) ABS OPTICAL DEPTH | (6, 144, 192) |  |
+| 9 | unspecified | COARSE (SOLUBLE) ABS OPTICAL DEPTH | (6, 144, 192) |  |
+| 10 | unspecified | AITKEN (INSOL) ABS OPTICAL DEPTH | (6, 144, 192) |  |
+| 11 | unspecified | MINERAL DUST OPTICAL DEPTH IN RADN. | (6, 144, 192) |  |
+| 12 | unspecified | AITKEN MODE (SOLUBLE) OPTICAL DEPTH | (6, 144, 192) |  |
+| 13 | unspecified | ACCUM MODE (SOLUBLE) OPTICAL DEPTH | (6, 144, 192) |  |
+| 14 | unspecified | COARSE MODE (SOLUBLE) OPTICAL DEPTH | (6, 144, 192) |  |
+| 15 | unspecified | AITKEN MODE (INSOL) OPTICAL DEPTH | (6, 144, 192) |  |
+| 16 | unspecified | COSP: ISCCP WEIGHTED CLOUD TAU | (144, 192) |  |
+| 17 | unspecified | COSP: ISCCP TOTAL CLOUD AREA | (144, 192) |  |
+| 18 | unspecified | LARGE SCALE LIQUID WATER PATH kg/m2 | (144, 192) |  |
+| 19 | unspecified | CLEAN-AIR UPWARD LW FLUX ON LEVELS | (86, 144, 192) |  |
+| 20 | unspecified | CLEAR-CLEAN UPWARD LW FLUX ON LEVELS | (86, 144, 192) |  |
+| 21 | unspecified | MINERAL DUST ABS. OPICAL DEPTH | (6, 144, 192) |  |
+| 22 | field1641 | Dust wet dep flux ls precip  div 1 | (144, 192) |  |
+| 23 | field1641 | Dust wet dep flux ls precip  div 2 | (144, 192) |  |
+| 24 | field1641 | Dust wet dep flux ls precip  div 3 | (144, 192) |  |
+| 25 | field1641 | Dust wet dep flux ls precip  div 4 | (144, 192) |  |
+| 26 | field1641 | Dust wet dep flux ls precip  div 5 | (144, 192) |  |
+| 27 | field1641 | Dust wet dep flux ls precip  div 6 | (144, 192) |  |
+| 28 | field1534 | TURBULENT MIXING HT AFTER B.LAYER m | (144, 192) | m |
+| 29 | olr | TOA OUTGOING LW RAD AFTER B.LAYER | (144, 192) | W m-2 |
+| 30 | field1635 | Dust emissions div 1 (kg/m2/s) | (144, 192) |  |
+| 31 | field1635 | Dust emissions div 2 (kg/m2/s) | (144, 192) |  |
+| 32 | field1635 | Dust emissions div 3 (kg/m2/s) | (144, 192) |  |
+| 33 | field1635 | Dust emissions div 4 (kg/m2/s) | (144, 192) |  |
+| 34 | field1635 | Dust emissions div 5 (kg/m2/s) | (144, 192) |  |
+| 35 | field1635 | Dust emissions div 6 (kg/m2/s) | (144, 192) |  |
+| 36 | field1639 | Dust dry dep flux from lev 1 div 1 | (144, 192) |  |
+| 37 | field1639 | Dust dry dep flux from lev 1 div 2 | (144, 192) |  |
+| 38 | field1639 | Dust dry dep flux from lev 1 div 3 | (144, 192) |  |
+| 39 | field1639 | Dust dry dep flux from lev 1 div 4 | (144, 192) |  |
+| 40 | field1639 | Dust dry dep flux from lev 1 div 5 | (144, 192) |  |
+| 41 | field1639 | Dust dry dep flux from lev 1 div 6 | (144, 192) |  |
+| 42 | field1640 | Dust dry dep flux from lev 2 div 1 | (144, 192) |  |
+| 43 | field1640 | Dust dry dep flux from lev 2 div 2 | (144, 192) |  |
+| 44 | field1640 | Dust dry dep flux from lev 2 div 3 | (144, 192) |  |
+| 45 | field1640 | Dust dry dep flux from lev 2 div 4 | (144, 192) |  |
+| 46 | field1640 | Dust dry dep flux from lev 2 div 5 | (144, 192) |  |
+| 47 | field1640 | Dust dry dep flux from lev 2 div 6 | (144, 192) |  |
+| 48 | field1642 | Dust wet dep flux conv precip div 1 | (144, 192) |  |
+| 49 | field1642 | Dust wet dep flux conv precip div 2 | (144, 192) |  |
+| 50 | field1642 | Dust wet dep flux conv precip div 3 | (144, 192) |  |
+| 51 | field1642 | Dust wet dep flux conv precip div 4 | (144, 192) |  |
+| 52 | field1642 | Dust wet dep flux conv precip div 5 | (144, 192) |  |
+| 53 | field1642 | Dust wet dep flux conv precip div 6 | (144, 192) |  |
+| 54 | ht | GEOPOTENTIAL HEIGHT ON THETA LEVELS | (85, 144, 192) | m |
+| 55 | u | U COMPNT OF WIND ON P LEV/UV GRID | (39, 145) | m s-1 |
+| 56 | v | V COMPNT OF WIND ON P LEV/UV GRID | (39, 145) | m s-1 |
+| 57 | temp | TEMPERATURE ON P LEV/T GRID        | | (39, 144) | K |
+| 58 | ht | GEOPOTENTIAL HEIGHT ON P LEV/T GRID| | (39, 144) | m |
+| 59 | psag | HEAVYSIDE FN ON P LEV/UV GRID | (39, 145) | 0-1 |
+| 60 | psag | HEAVYSIDE FN ON P LEV/T GRID       | | (39, 144) | 0-1 |
+| 61 | p | Pressure at Tropopause Level | (144, 192) | Pa |
+| 62 | temp | Temperature at Tropopause Level | (144, 192) | K |
+| 63 | ht | Height at Tropopause Level | (144, 192) | m |
+| 64 | u | U COMPNT OF WIND AFTER TIMESTEP | (85, 144, 192) | m s-1 |
+| 65 | v | V COMPNT OF WIND AFTER TIMESTEP | (85, 145, 192) | m s-1 |
+| 66 | ht | OROGRAPHY (/STRAT LOWER BC) | (144, 192) | m |
+| 67 | dz_dt | W COMPNT OF WIND AFTER TIMESTEP | (85, 144, 192) | m s-1 |
+| 68 | p | PRESSURE AT RHO LEVELS AFTER TS | (86, 144, 192) | Pa |
+| 69 | p | PRESSURE AT THETA LEVELS AFTER TS | (85, 144, 192) | Pa |
+| 70 | p | SURFACE PRESSURE AFTER TIMESTEP | (144, 192) | Pa |
+| 71 | field1634 | Dust division 1  mass mixing ratio | (85, 144, 192) |  |
+| 72 | field1634 | Dust division 2  mass mixing ratio | (85, 144, 192) |  |
+| 73 | field1634 | Dust division 3  mass mixing ratio | (85, 144, 192) |  |
+| 74 | field1634 | Dust division 4  mass mixing ratio | (85, 144, 192) |  |
+| 75 | field1634 | Dust division 5  mass mixing ratio | (85, 144, 192) |  |
+| 76 | field1634 | Dust division 6  mass mixing ratio | (85, 144, 192) |  |
+| 77 | field2171 | DMS MASS MIXING RATIO AFTER TIMESTEP | (85, 144, 192) | kg kg-1 |
+| 78 | field2172 | SO2 MASS MIXING RATIO AFTER TIMESTEP | (85, 144, 192) | kg kg-1 |
+| 79 | field2202 | NUCLEATION MODE (SOLUBLE) H2SO4 MMR | (85, 144, 192) | kg kg-1 |
+| 80 | field2204 | AITKEN MODE (SOLUBLE) H2SO4 MMR | (85, 144, 192) | kg kg-1 |
+| 81 | field2205 | AITKEN MODE (SOLUBLE) BC MMR | (85, 144, 192) | kg kg-1 |
+| 82 | field2206 | AITKEN MODE (SOLUBLE) OM MMR | (85, 144, 192) | kg kg-1 |
+| 83 | field2208 | ACCUMULATION MODE (SOL) H2SO4 MMR | (85, 144, 192) | kg kg-1 |
+| 84 | field2209 | ACCUMULATION MODE (SOL) BC MMR | (85, 144, 192) | kg kg-1 |
+| 85 | field2210 | ACCUMULATION MODE (SOL) OM MMR | (85, 144, 192) | kg kg-1 |
+| 86 | field2211 | ACCUMULATION MODE (SOL) SEA SALT MMR | (85, 144, 192) | kg kg-1 |
+| 87 | field2214 | COARSE MODE (SOLUBLE) H2SO4 MMR | (85, 144, 192) | kg kg-1 |
+| 88 | field2215 | COARSE MODE (SOLUBLE) BC MMR | (85, 144, 192) | kg kg-1 |
+| 89 | field2216 | COARSE MODE (SOLUBLE) OM MMR | (85, 144, 192) | kg kg-1 |
+| 90 | field2217 | COARSE MODE (SOLUBLE) SEA SALT MMR | (85, 144, 192) | kg kg-1 |
+| 91 | field2220 | AITKEN MODE (INSOLUBLE) BC MMR | (85, 144, 192) | kg kg-1 |
+| 92 | field2221 | AITKEN MODE (INSOLUBLE) OM MMR | (85, 144, 192) | kg kg-1 |
+| 93 | field2226 | NUCLEATION MODE (SOLUBLE) OM MMR | (85, 144, 192) | kg kg-1 |
+| 94 | molecfluxd | PRIMARY H2SO4 TO AITKEN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 95 | molecfluxd | PRIMARY H2SO4 TO ACCUMULATION (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 96 | molecfluxd | PRIMARY H2SO4 TO COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 97 | molecfluxd | PRIMARY SEA-SALT TO ACCUMULTN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 98 | molecfluxd | PRIMARY SEA-SALT TO COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 99 | molecfluxd | PRIMARY BLACK CARBON TO AITKEN (INS) | (85, 144, 192) | s-1 cm-3 |
+| 100 | molecfluxd | PRIMARY OM TO AITKEN (INS) | (85, 144, 192) | s-1 cm-3 |
+| 101 | molecfluxd | DRY DEPOSITION H2SO4 NUCLN. (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 102 | molecfluxd | DRY DEPOSITION H2SO4 AITKEN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 103 | molecfluxd | DRY DEPOSITION H2SO4 ACCUMULTN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 104 | molecfluxd | DRY DEPOSITION H2SO4 COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 105 | molecfluxd | DRY DEPOSITION SEA-SALT ACC (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 106 | molecfluxd | DRY DEPOSITION SEA-SALT COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 107 | molecfluxd | DRY DEPOSITION BLK CARB AITKEN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 108 | molecfluxd | DRY DEPOSITION BLK CARB ACCUM. (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 109 | molecfluxd | DRY DEPOSITION BLK CARB COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 110 | molecfluxd | DRY DEPOSITION BLK CARB AITKEN (INS) | (85, 144, 192) | s-1 cm-3 |
+| 111 | molecfluxd | DRY DEPOSITION OM NUCLEATION (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 112 | molecfluxd | DRY DEPOSITION OM AITKEN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 113 | molecfluxd | DRY DEPOSITION OM ACCUMULATION (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 114 | molecfluxd | DRY DEPOSITION OM COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 115 | molecfluxd | DRY DEPOSITION OM AITKEN (INS) | (85, 144, 192) | s-1 cm-3 |
+| 116 | molecfluxd | NUC SCAVENGING H2SO4 AITKEN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 117 | molecfluxd | NUC SCAVENGING H2SO4 ACCUMULTN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 118 | molecfluxd | NUC SCAVENGING H2SO4 COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 119 | molecfluxd | NUC SCAVENGING SEA-SALT ACCUM. (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 120 | molecfluxd | NUC SCAVENGING SEA-SALT COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 121 | molecfluxd | NUC SCAVENGING BLK CARB AITKEN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 122 | molecfluxd | NUC SCAVENGING BLK CARB ACCUM. (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 123 | molecfluxd | NUC SCAVENGING BLK CARB COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 124 | molecfluxd | NUC SCAVENGING OM AITKEN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 125 | molecfluxd | NUC SCAVENGING OM ACCUMULATION (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 126 | molecfluxd | NUC SCAVENGING OM COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 127 | molecfluxd | IMP SCAVENGING H2SO4 NUCLN. (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 128 | molecfluxd | IMP SCAVENGING H2SO4 AITKEN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 129 | molecfluxd | IMP SCAVENGING H2SO4 ACCUMULTN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 130 | molecfluxd | IMP SCAVENGING H2SO4 COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 131 | molecfluxd | IMP SCAVENGING SEA-SALT ACCUM. (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 132 | molecfluxd | IMP SCAVENGING BLK CARB AITKEN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 133 | molecfluxd | IMP SCAVENGING BLK CARB ACCUM. (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 134 | molecfluxd | IMP SCAVENGING BLK CARB COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 135 | molecfluxd | IMP SCAVENGING BLK CARB AITKEN (INS) | (85, 144, 192) | s-1 cm-3 |
+| 136 | molecfluxd | IMP SCAVENGING OM NUCLEATION (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 137 | molecfluxd | IMP SCAVENGING OM AITKEN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 138 | molecfluxd | IMP SCAVENGING OM ACCUMULATION (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 139 | molecfluxd | IMP SCAVENGING OM COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 140 | molecfluxd | IMP SCAVENGING OM AITKEN (INS) | (85, 144, 192) | s-1 cm-3 |
+| 141 | molecfluxd | CONDENSATION OM1 TO NUCLEATION (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 142 | molecfluxd | CONDENSATION OM1 TO AITKEN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 143 | molecfluxd | CONDENSATION OM1 TO ACCUMULTN (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 144 | molecfluxd | CONDENSATION OM1 TO COARSE (SOL) | (85, 144, 192) | s-1 cm-3 |
+| 145 | molecfluxd | CONDENSATION OM1 TO AITKEN (INSOL) | (85, 144, 192) | s-1 cm-3 |
+| 146 | unspecified | H2O mass mixing ratio (kg/kg) | (85, 144, 192) |  |
+| 147 | unspecified | Plume scvnging Ait-sol H2SO4 (mol/s) | (144, 192) |  |
+| 148 | unspecified | Plume scavenging Ait-sol BC  (mol/s) | (144, 192) |  |
+| 149 | unspecified | Plume scavenging Ait-sol OM (mol/s) | (144, 192) |  |
+| 150 | unspecified | Plume scvnging acc-sol H2SO4 (mol/s) | (144, 192) |  |
+| 151 | unspecified | Plume scavenging acc-sol BC  (mol/s) | (144, 192) |  |
+| 152 | unspecified | Plume scavenging acc-sol OM (mol/s) | (144, 192) |  |
+| 153 | unspecified | Plume scavenging acc-sol Cl  (mol/s) | (144, 192) |  |
+| 154 | unspecified | Plume scvnging cor-sol H2SO4 (mol/s) | (144, 192) |  |
+| 155 | unspecified | Plume scavenging cor-sol BC  (mol/s) | (144, 192) |  |
+| 156 | unspecified | Plume scavenging cor-sol OM (mol/s) | (144, 192) |  |
+| 157 | unspecified | Plume scavenging cor-sol Cl  (mol/s) | (144, 192) |  |
+| 158 | molfluxd | SO2 DRY DEPOSITION (3D) | (85, 144, 192) | mol s-1 m-3 |
+| 159 | molfluxd | SO2 WET DEPOSITION (3D) | (85, 144, 192) | mol s-1 m-3 |
