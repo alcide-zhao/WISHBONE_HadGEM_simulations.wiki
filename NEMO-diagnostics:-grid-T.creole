@@ -1,0 +1,76 @@
+|** variable name** |**  standard_name **|** Units** |
+| T300m | temperature * e3t | degree_C*m |
+| Tsum300m | temperature * e3t | degree_C*m |
+| addqns | net_additional_downward_non_solar_flux_at_sea_water_surface | W/m2 |
+| agessc | sea_water_age_since_surface_contact | yr |
+| berg_latent_heat_flux | latent_heat_flux_from_icebergs | W/m2 |
+| dispkexyfo3d | Dissipation of kinetic energy by lateral viscosity | W/m^3 |
+| e3t300m | cell_thickness | degree_C*m |
+| e3t_vsum300m | cell_thickness | degree_C*m |
+| empmr | water_flux_out_of_sea_ice_and_sea_water | kg/m2/s |
+| evs | water_evaporation_flux | kg/m2/s |
+| ficeberg | water_flux_into_sea_water_from_icebergs | kg/m2/s |
+| friver | water_flux_into_sea_water_from_rivers | kg/m2/s |
+| fsitherm | Water flux due to freezing/melting | kg/m2/s |
+| hfds | surface_downward_heat_flux_in_sea_water | W/m2 |
+| hfevapds | temperature_flux_due_to_evaporation_expressed_as_heat_flux_out_of_sea_water | W/m2 |
+| hflx_rnf | temperature_flux_due_to_runoff_expressed_as_heat_flux_into_sea_water | W/m2 |
+| hfrainds | temperature_flux_due_to_rain_expressed_as_heat_flux_into_sea_water | W/m2 |
+| masscello | sea_water_mass_per_unit_area | kg/m2 |
+| mlotst | ocean_mixed_layer_thickness_defined_by_sigma_theta | m |
+| mlotstmax | ocean_mixed_layer_thickness_defined_by_sigma_theta | m |
+| mlotstmin | ocean_mixed_layer_thickness_defined_by_sigma_theta | m |
+| mlotstsq | square_of_ocean_mixed_layer_thickness_defined_by_sigma_theta | m2 |
+| opottempadvect | layer integrated heat-trend : total advection | W/m2 |
+| opottempdiff | layer integrated heat-trend : pure vert. diffusion | W/m2 |
+| opottempmint | integral_wrt_depth_of_product_of_density_and_potential_temperature | degC kg m-2 |
+| opottemppmdiff | layer integrated heat-trend : isopycnal diffusion | W/m2 |
+| opottemptend | layer integrated heat-trend: total model trend : | W/m2 |
+| osaltadvect | layer integrated salt   -trend : total advection | Kg/m2/s |
+| osaltdiff | layer integrated salt   -trend : pure vert. diffusion | kg/m2/s |
+| osaltpmdiff | layer integrated salt   -trend : isopycnal diffusion | kg/m2/s |
+| osalttend | layer integrated salt   -trend: total model trend : | kg/m2/s |
+| pbo | sea_water_pressure_at_sea_floor | dbar |
+| pr | rainfall_flux | kg/m2/s |
+| prsn | snowfall_flux | kg/m2/s |
+| rsdo | downwelling_shortwave_flux_in_sea_water | W/m2 |
+| rsdoabsorb | layer integrated heat-trend : solar flux | W/m2 |
+| sfdsi | downward_sea_ice_basal_salt_flux | 0.001/m2/s |
+| snow_ai_cea | snowfall_flux | kg/m2/s |
+| snowpre | snowfall_flux | kg/m2/s |
+| so | sea_water_salinity | 0.001 |
+| sob | sea bottom salinity | 0.001 |
+| sohfcisf | Ice shelf heat content flux | W/m2 |
+| sohflisf | Ice shelf latent heat flux | W/m2 |
+| soicecov | sea_ice_area_fraction | 1 |
+| somint | integral_wrt_depth_of_product_of_density_and_salinity | 1e-3 kg m-2 |
+| somixhgt | ocean_mixed_layer_thickness_defined_by_vertical_tracer_diffusivity | m |
+| somxl010 | ocean_mixed_layer_thickness_defined_by_sigma_theta | m |
+| somxzint1 | ocean_mixed_layer_thickness_defined_by_sigma_theta | m |
+| sos | sea_surface_salinity | 0.001 |
+| sosafldo | salt_flux_into_sea_water | 0.001/m2/s |
+| sossq | square_of_sea_surface_Salinity | 1e-06 |
+| sowaflup | water_flux_out_of_sea_ice_and_sea_water | kg/m2/s |
+| sowflisf | Ice shelf melting | kg/m2/s |
+| sowindsp | wind_speed | m/s |
+| strd_atf_li | layer integrated salt   -trend: asselin time filter  | Kg/m2/s |
+| strd_bbl_li | layer integrated salt   -trend: bottom boundary layer  | Kg/m2/s |
+| strd_evd_li | layer integrated salt -trend: evd convection  | Kg/m2/s |
+| t20d | depth_of_isosurface_of_sea_water_potential_temperature | m |
+| thetao | sea_water_potential_temperature | degree_C |
+| thkcello | cell_thickness | m |
+| tnkebto | tendency_of_ocean_kinetic_energy_content_due_to_parameterised_eddy_advection | W/s^2 |
+| tnpeo | Tendency of ocean potential energy content | W/m2 |
+| tob | sea bottom temperature | degree_C |
+| tos | sea_surface_temperature | degree_C |
+| tossq | square_of_sea_surface_temperature | degree_C2 |
+| ttrd_atf_li | layer integrated heat-trend: asselin time filter  | W/m2 |
+| ttrd_bbl_li | layer integrated heat-trend: bottom boundary layer  | W/m2 |
+| ttrd_evd_li | layer integrated heat -trend: evd convection  | W/m2 |
+| ttrd_qns_li | layer integrated heat-trend : non-solar flux + runoff | W/m2 |
+| vohfcisf | Ice shelf heat content flux | W/m2 |
+| vohflisf | Ice shelf latent heat flux | W/m2 |
+| vowflisf | Ice shelf melting | kg/m2/s |
+| zfull | depth_below_geoid | m |
+| zos | sea_surface_height_above_geoid | m |
+| zossq | square_of_sea_surface_height_above_geoid | m2 |
