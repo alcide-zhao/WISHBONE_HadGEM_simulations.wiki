@@ -1,1 +1,21 @@
 |**PP#** |  **variable name**  |  **long name** | **dims** | **units** |
+| 1 | unspecified | COSP: MASK FOR CALIPSO MID-LEVEL CF | (144, 192) |  |
+| 2 | unspecified | COSP: MASK FOR CALIPSO HIGH-LEVEL CF | (144, 192) |  |
+| 3 | unspecified | COSP: MASK FOR CALIPSO TOTAL CF | (144, 192) |  |
+| 4 | unspecified | COSP: MASK FOR CALIPSO CF ON 40 LVLS | (40, 144, 192) |  |
+| 5 | unspecified | COSP: ISCCP/MISR/MODIS CLOUD WEIGHTS | (144, 192) |  |
+| 6 | unspecified | COSP: ISCCP WEIGHTED CLOUD ALBEDO | (144, 192) |  |
+| 7 | unspecified | COSP: ISCCP WEIGHTED CLOUD TOP PRES. | (144, 192) |  |
+| 8 | unspecified | COSP: ISCCP TOTAL CLOUD AREA | (144, 192) |  |
+| 9 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 10 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 11 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 12 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 13 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 14 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 15 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 16 | field30 | COSP: CALIPSO LOW-LEVEL CLOUD | (144, 192) | 0-1 |
+| 17 | field30 | COSP: CALIPSO MID-LEVEL CLOUD | (144, 192) | 0-1 |
+| 18 | field30 | COSP: CALIPSO HIGH-LEVEL CLOUD | (144, 192) | 0-1 |
+| 19 | field30 | COSP: CALIPSO TOTAL CLOUD FRACTION | (144, 192) | 0-1 |
+| 20 | field30 | COSP: CALIPSO CLOUD AREA 40 CSAT LVS | (40, 144, 192) | 0-1 |
