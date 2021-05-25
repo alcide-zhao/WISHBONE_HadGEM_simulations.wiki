@@ -1,1 +1,22 @@
 |**PP#** |  **variable name**  |  **long name** | **dims** | **units** |
+| 1 | field421 | SOUTHWARD FLUX - SPECTRAL PSEUDOMOM. | (6145, 192) |  |
+| 2 | field422 | WESTWARD FLUX - SPECTRAL PSEUDOMOM. | (6144, 192) |  |
+| 3 | field423 | NORTHWARD FLUX - SPECTRAL PSEUDOMOM. | (6145, 192) |  |
+| 4 | field424 | EASTWARD FORCE FROM SPECTRAL GW | (6144, 192) |  |
+| 5 | field425 | NORTHWARD FORCE FROM SPECTRAL GW | (6145, 192) |  |
+| 6 | field1095 | E. FLUX SPECTRAL PSEUDOMOM. P LEVS | (36, 145) |  |
+| 7 | field1096 | W. FLUX SPECTRAL PSEUDOMOM. P LEVS | (36, 145) |  |
+| 8 | field1097 | EAST. FORCE FROM SPECTRAL GW P LEVS | (36, 145) |  |
+| 9 | field68 | U-ACCEL FROM SATURATED STRESS | (85, 144, 192) | m s-2 |
+| 10 | field69 | V-ACCEL FROM SATURATED STRESS | (85, 145, 192) | m s-2 |
+| 11 | field1588 | X COMPONENT OF GW SATURATION STRESS | (85, 144, 192) | N m-2 |
+| 12 | field1589 | Y COMPONENT OF GW SATURATION STRESS | (85, 145, 192) | N m-2 |
+| 13 | field1098 | X COMPT OF GRAV. WAVE STRESS P LEVS | (36, 145) |  |
+| 14 | field1099 | U-ACCEL FROM SATURATED STRESS P LEVS | (36, 145) |  |
+| 15 | u | U COMPNT OF WIND ON P LEV/UV GRID | (36, 145) | m s-1 |
+| 16 | v | V COMPNT OF WIND ON P LEV/UV GRID | (36, 145) | m s-1 |
+| 17 | dz_dt | W COMPNT OF WIND ON P LEV/UV GRID | (36, 145) | m s-1 |
+| 18 | temp | TEMPERATURE ON P LEV/UV GRID | (36, 145) | K |
+| 19 | q | SPECIFIC HUMIDITY ON P LEV/UV GRID | (36, 145) | kg kg-1 |
+| 20 | psag | HEAVYSIDE FN ON P LEV/UV GRID | (36, 145) | 0-1 |
+| 21 | u | U COMPNT OF WIND AFTER TIMESTEP | (85, 144, 192) | m s-1 |
