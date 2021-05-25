@@ -1,0 +1,10 @@
+|**PP#** |  **variable name**  |  **long name**  | **units** |
+| 1 | field202 | FRACTION OF LAND | W m-2 |
+| 2 | snowdepth | SNOW MASS AFTER HYDROLOGY      KG/M2 | kg m-2 |
+| 3 | field271 | CANOPY WATER CONTENT | kg m-2 |
+| 4 | sm | SOIL MOISTURE CONTENT IN A LAYER | kg m-2 |
+| 5 | ke | TOTAL KE PER UA WITH W  RHO GRID | J m-2 |
+| 6 | unspecified | column integral cvT per unit area |  |
+| 7 | unspecified | column integral gr per unit area |  |
+| 8 | lsm | LAND MASK (No halo) (LAND=TRUE) |  |
+| 9 | ht | OROGRAPHY (/STRAT LOWER BC) | m |
