@@ -1,1 +1,11 @@
 |**PP#** |  **variable name**  |  **long name** | **dims** | **units** |
+| 1 | field201 | OUTGOING SW RAD FLUX (TOA) | (144, 192) | W m-2 |
+| 2 | field207 | CLEAR-SKY (II) UPWARD SW FLUX (TOA) | (144, 192) | W m-2 |
+| 3 | csolr | CLEAR-SKY (II) UPWARD LW FLUX (TOA) | (144, 192) | W m-2 |
+| 4 | unspecified | COSP: ISCCP/MISR/MODIS CLOUD WEIGHTS | (144, 192) |  |
+| 5 | unspecified | COSP: ISCCP WEIGHTED CLOUD ALBEDO | (144, 192) |  |
+| 6 | unspecified | COSP: ISCCP WEIGHTED CLOUD TOP PRES. | (144, 192) |  |
+| 7 | unspecified | COSP: ISCCP TOTAL CLOUD AREA | (144, 192) |  |
+| 8 | olr | TOA OUTGOING LW RAD AFTER B.LAYER | (144, 192) | W m-2 |
+| 9 | snowdepth | SNOW AMOUNT OVER LAND AFT TSTP KG/M2 | (144, 192) | kg m-2 |
+| 10 | iceconc | FRAC OF SEA ICE IN SEA AFTER TSTEP | (144, 192) | 0-1 |
