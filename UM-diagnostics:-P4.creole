@@ -55,10 +55,10 @@
 | 54 | ht | GEOPOTENTIAL HEIGHT ON THETA LEVELS | m |
 | 55 | u | U COMPNT OF WIND ON P LEV/UV GRID | m s-1 |
 | 56 | v | V COMPNT OF WIND ON P LEV/UV GRID | m s-1 |
-| 57 | temp | TEMPERATURE ON P LEV/T GRID        | | K |
-| 58 | ht | GEOPOTENTIAL HEIGHT ON P LEV/T GRID| | m |
+| 57 | temp | TEMPERATURE ON P LEV/T GRID        | K |
+| 58 | ht | GEOPOTENTIAL HEIGHT ON P LEV/T GRID| m |
 | 59 | psag | HEAVYSIDE FN ON P LEV/UV GRID | 0-1 |
-| 60 | psag | HEAVYSIDE FN ON P LEV/T GRID       | | 0-1 |
+| 60 | psag | HEAVYSIDE FN ON P LEV/T GRID       | 0-1 |
 | 61 | p | Pressure at Tropopause Level | Pa |
 | 62 | temp | Temperature at Tropopause Level | K |
 | 63 | ht | Height at Tropopause Level | m |
