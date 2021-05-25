@@ -1,1 +1,8 @@
 |**PP#** |  **variable name**  |  **long name** | **dims** | **units** |
+| 1 | ht | GEOPOTENTIAL HEIGHT ON P LEV/P GRID | (144, 192) | m |
+| 2 | p | PRESSURE AT MEAN SEA LEVEL | (144, 192) | Pa |
+| 3 | u | U COMPNT OF WIND ON P LEV/UV GRID | (6, 145, 192) | m s-1 |
+| 4 | v | V COMPNT OF WIND ON P LEV/UV GRID | (6, 145, 192) | m s-1 |
+| 5 | dz_dt | W COMPNT OF WIND ON P LEV/UV GRID | (6, 145, 192) | m s-1 |
+| 6 | temp | TEMPERATURE ON P LEV/UV GRID | (6, 145, 192) | K |
+| 7 | q | SPECIFIC HUMIDITY ON P LEV/UV GRID | (6, 145, 192) | kg kg-1 |
