@@ -1,31 +1,31 @@
-|**PP#** |  **variable name**  |  **long name**  | **units** |
-| 1 | unspecified | TEMPERATURE       INCR: swrad scheme |  |
-| 2 | unspecified | SPECIFIC HUMIDITY INCR: swrad scheme |  |
-| 3 | csswhr | CLEAR-SKY SW HEATING RATES | K s-1 |
-| 4 | unspecified | TEMPERATURE INCR: lwrad MINUS LH PC2 |  |
-| 5 | unspecified | TEMPERATURE       INCR: lwrad scheme |  |
-| 6 | unspecified | SPECIFIC HUMIDITY INCR: lwrad scheme |  |
-| 7 | cslwhr | CLEAR-SKY LW HEATING RATES | K s-1 |
-| 8 | unspecified | TEMPERATURE INCR: pc2 checks |  |
-| 9 | unspecified | SPECIFIC HUMIDITY INCR: pc2 checks |  |
-| 10 | unspecified | TEMPERATURE       INCR: ls rain |  |
-| 11 | unspecified | SPECIFIC HUMIDITY INCR: ls rain |  |
-| 12 | unspecified | GW HEATING TEMPERATURE INC |  |
-| 13 | unspecified | TEMPERATURE INCR: En cor K/Timestep |  |
-| 14 | unspecified | THETA TENDENCY SPT INCREMENT |  |
-| 15 | unspecified | Q TENDENCY SPT INCREMENT |  |
-| 16 | unspecified | TEMPERATURE       INCR: bdy layer |  |
-| 17 | unspecified | SPECIFIC HUMIDITY INCR: bdy layer |  |
-| 18 | unspecified | LIQUID WATER TEMP INCR: bdy layer |  |
-| 19 | unspecified | TOTAL (LIQ) WATER INCR: bdy layer |  |
-| 20 | unspecified | TEMPERATURE       INCR: convection |  |
-| 21 | unspecified | SPECIFIC HUMIDITY INCR: convection |  |
-| 22 | unspecified | TEMPERATURE INC:convect +(PC2 inhom) |  |
-| 23 | unspecified | Q     INCR: convection +(PC2 inhom) |  |
-| 24 | unspecified | TEMPERATURE INCR: pc2 initialisation |  |
-| 25 | unspecified | SPECIFIC HUMIDITY INCR: pc2 initiali |  |
-| 26 | unspecified | TEMPERATURE INCR: pc2 pres change |  |
-| 27 | unspecified | SPECIFIC HUMIDITY INCR: pc2 pressure |  |
-| 28 | temp | T TOTAL INCREMENT ON MODEL LEVELS | K |
-| 29 | q | Q TOTAL INCREMENT ON MODEL LEVELS | kg kg-1 |
-| 30 | ht | OROGRAPHY (/STRAT LOWER BC) | m |
+|**PP#** |  **variable name**  |  **long name** | **dims** | | **units** |
+| 1 | unspecified | TEMPERATURE       INCR: swrad scheme | (85, 144, 192) |  |
+| 2 | unspecified | SPECIFIC HUMIDITY INCR: swrad scheme | (85, 144, 192) |  |
+| 3 | csswhr | CLEAR-SKY SW HEATING RATES | (85, 144, 192) | K s-1 |
+| 4 | unspecified | TEMPERATURE INCR: lwrad MINUS LH PC2 | (85, 144, 192) |  |
+| 5 | unspecified | TEMPERATURE       INCR: lwrad scheme | (85, 144, 192) |  |
+| 6 | unspecified | SPECIFIC HUMIDITY INCR: lwrad scheme | (85, 144, 192) |  |
+| 7 | cslwhr | CLEAR-SKY LW HEATING RATES | (85, 144, 192) | K s-1 |
+| 8 | unspecified | TEMPERATURE INCR: pc2 checks | (85, 144, 192) |  |
+| 9 | unspecified | SPECIFIC HUMIDITY INCR: pc2 checks | (85, 144, 192) |  |
+| 10 | unspecified | TEMPERATURE       INCR: ls rain | (85, 144, 192) |  |
+| 11 | unspecified | SPECIFIC HUMIDITY INCR: ls rain | (85, 144, 192) |  |
+| 12 | unspecified | GW HEATING TEMPERATURE INC | (85, 144, 192) |  |
+| 13 | unspecified | TEMPERATURE INCR: En cor K/Timestep | (85, 144, 192) |  |
+| 14 | unspecified | THETA TENDENCY SPT INCREMENT | (85, 144, 192) |  |
+| 15 | unspecified | Q TENDENCY SPT INCREMENT | (85, 144, 192) |  |
+| 16 | unspecified | TEMPERATURE       INCR: bdy layer | (85, 144, 192) |  |
+| 17 | unspecified | SPECIFIC HUMIDITY INCR: bdy layer | (85, 144, 192) |  |
+| 18 | unspecified | LIQUID WATER TEMP INCR: bdy layer | (85, 144, 192) |  |
+| 19 | unspecified | TOTAL (LIQ) WATER INCR: bdy layer | (85, 144, 192) |  |
+| 20 | unspecified | TEMPERATURE       INCR: convection | (85, 144, 192) |  |
+| 21 | unspecified | SPECIFIC HUMIDITY INCR: convection | (85, 144, 192) |  |
+| 22 | unspecified | TEMPERATURE INC:convect +(PC2 inhom) | (85, 144, 192) |  |
+| 23 | unspecified | Q     INCR: convection +(PC2 inhom) | (85, 144, 192) |  |
+| 24 | unspecified | TEMPERATURE INCR: pc2 initialisation | (85, 144, 192) |  |
+| 25 | unspecified | SPECIFIC HUMIDITY INCR: pc2 initiali | (85, 144, 192) |  |
+| 26 | unspecified | TEMPERATURE INCR: pc2 pres change | (85, 144, 192) |  |
+| 27 | unspecified | SPECIFIC HUMIDITY INCR: pc2 pressure | (85, 144, 192) |  |
+| 28 | temp | T TOTAL INCREMENT ON MODEL LEVELS | (85, 144, 192) | K |
+| 29 | q | Q TOTAL INCREMENT ON MODEL LEVELS | (85, 144, 192) | kg kg-1 |
+| 30 | ht | OROGRAPHY (/STRAT LOWER BC) | (144, 192) | m |
