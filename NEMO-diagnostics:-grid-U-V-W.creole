@@ -1,0 +1,16 @@
+|** variable name** |**  standard_name **|** Units** |
+| avt_evd | enhanced_vertical_heat_diffusivity | m2/s |
+| diftrblo | ocean_tracer_bolus_laplacian_diffusivity | m2/s |
+| diftrto | ocean_vertical_tracer_diffusivity_due_to_tides | m2/s |
+| difvho | ocean_vertical_heat_diffusivity | m2/s |
+| difvmo | ocean_vertical_momentum_diffusivity | m2/s |
+| difvso | ocean_vertical_salt_diffusivity | m2/s |
+| hfz_eiv3d | ocean_heat_z_transport_due_to_bolus_advection | W |
+| obvfsq | square_of_brunt_vaisala_frequency_in_sea_water | 1/s^2 |
+| w2o | square_of_upward_sea_water_velocity | m/s |
+| wmo | upward_ocean_mass_transport | kg/s |
+| wmo_eiv | bolus_upward_ocean_mass_transport | kg/s |
+| wo | upward_sea_water_velocity | m/s |
+| ws | product_of_upward_sea_water_velocity_and_salinity | PSU m/s |
+| wt | product_of_upward_sea_water_velocity_and_temperature | degree_C m/s |
+| zhalf | depth_below_geoid | m |
