@@ -1,1 +1,228 @@
 |**PP#** |  **variable name**  |  **long name** | **dims** | **units** |
+| 1 | field200 | INCOMING SW RAD FLUX (TOA): ALL TSS | (144, 192) | W m-2 |
+| 2 | field201 | OUTGOING SW RAD FLUX (TOA) | (144, 192) | W m-2 |
+| 3 | field207 | CLEAR-SKY (II) UPWARD SW FLUX (TOA) | (144, 192) | W m-2 |
+| 4 | field208 | CLEAR-SKY (II) DOWN SURFACE SW FLUX | (144, 192) | W m-2 |
+| 5 | field207 | CLEAR-SKY (II) UP SURFACE SW FLUX | (144, 192) | W m-2 |
+| 6 | solar | DIFFUSE SURFACE SW FLUX : CORRECTED | (144, 192) | W m-2 |
+| 7 | unspecified | UPWARD SW FLUX ON LEVELS | (86, 144, 192) |  |
+| 8 | unspecified | DOWNWARD SW FLUX ON LEVELS | (86, 144, 192) |  |
+| 9 | unspecified | CLEAR-SKY UPWARD SW FLUX ON LEVELS | (86, 144, 192) |  |
+| 10 | unspecified | CLEAR-SKY DOWNWARD SW FLUX ON LEVELS | (86, 144, 192) |  |
+| 11 | field203 | TOTAL DOWNWARD SURFACE SW FLUX | (144, 192) | W m-2 |
+| 12 | field1807 | COLUMN-INTEGRATED Nd * SAMP. WEIGHT | (144, 192) |  |
+| 13 | field1808 | SAMP. WEIGHT FOR COL. INT. Nd | (144, 192) |  |
+| 14 | unspecified | CDNC @CLOUD TOP * WEIGHT | (144, 192) |  |
+| 15 | unspecified | WEIGHT FOR CDNC @CLOUD TOP | (144, 192) |  |
+| 16 | field203 | SW DOWN OVER ICE, WGHTD (aggr)(W/m2) | (144, 192) | W m-2 |
+| 17 | field203 | SW UP OVER ICE, WGHTED (aggr)(W/m2) | (144, 192) | W m-2 |
+| 18 | longwave | NET DOWN SURFACE LW RAD FLUX | (144, 192) | W m-2 |
+| 19 | field30 | TOTAL CLOUD AMOUNT IN LW RADIATION | (144, 192) | 0-1 |
+| 20 | olr | OUTGOING LW RAD FLUX (TOA) | (144, 192) | W m-2 |
+| 21 | csolr | CLEAR-SKY (II) UPWARD LW FLUX (TOA) | (144, 192) | W m-2 |
+| 22 | ilr | DOWNWARD LW RAD FLUX: SURFACE | (144, 192) | W m-2 |
+| 23 | csilr | CLEAR-SKY (II) DOWN SURFACE LW FLUX | (144, 192) | W m-2 |
+| 24 | unspecified | UPWARD LW FLUX ON LEVELS | (86, 144, 192) |  |
+| 25 | unspecified | DOWNWARD LW FLUX ON LEVELS | (86, 144, 192) |  |
+| 26 | unspecified | CLEAR-SKY UPWARD LW FLUX ON LEVELS | (86, 144, 192) |  |
+| 27 | unspecified | CLEAR-SKY DOWNWARD LW FLUX ON LEVELS | (86, 144, 192) |  |
+| 28 | unspecified | AITKEN MODE (SOLUBLE) STRATO  AOD | (6, 144, 192) |  |
+| 29 | unspecified | ACCUM MODE (SOLUBLE) STRATO AOD | (6, 144, 192) |  |
+| 30 | unspecified | COARSE MODE (SOLUBLE) STRATO AOD | (6, 144, 192) |  |
+| 31 | unspecified | AITKEN MODE (INSOL) STRATO AOD | (6, 144, 192) |  |
+| 32 | CH3COO2 | TOTAL CLOUD AMOUNT ON LEVELS | (85, 144, 192) |  |
+| 33 | unspecified | MINERAL DUST OPTICAL DEPTH IN RADN. | (6, 144, 192) |  |
+| 34 | QCL | GRIDBOX LSC Qcl IN RADIATION   KG/KG | (85, 144, 192) | kg kg-1 |
+| 35 | QCF | GRIDBOX LSC Qcf IN RADIATION   KG/KG | (85, 144, 192) | kg kg-1 |
+| 36 | field1425 | GRIDBOX LIQ LSC CF IN RADIATION | (85, 144, 192) |  |
+| 37 | field1426 | GRIDBOX ICE LSC CF IN RADIATION | (85, 144, 192) |  |
+| 38 | cldamount | CONVECTIVE CORE 3D CLOUD FRACTION | (85, 144, 192) | 0-1 |
+| 39 | QCL | GRIDBOX CONVECTIVE CORE Qcl    KG/KG | (85, 144, 192) | kg kg-1 |
+| 40 | QCF | GRIDBOX CONVECTIVE CORE Qcf    KG/KG | (85, 144, 192) | kg kg-1 |
+| 41 | unspecified | COSP: MASK FOR CALIPSO LOW-LEVEL CF | (144, 192) |  |
+| 42 | unspecified | COSP: MASK FOR CALIPSO MID-LEVEL CF | (144, 192) |  |
+| 43 | unspecified | COSP: MASK FOR CALIPSO HIGH-LEVEL CF | (144, 192) |  |
+| 44 | unspecified | COSP: MASK FOR CALIPSO TOTAL CF | (144, 192) |  |
+| 45 | unspecified | COSP: MASK FOR CALIPSO CF ON 40 LVLS | (40, 144, 192) |  |
+| 46 | unspecified | COSP: ISCCP/MISR/MODIS CLOUD WEIGHTS | (144, 192) |  |
+| 47 | unspecified | COSP: ISCCP WEIGHTED CLOUD ALBEDO | (144, 192) |  |
+| 48 | unspecified | COSP: ISCCP WEIGHTED CLOUD TOP PRES. | (144, 192) |  |
+| 49 | unspecified | COSP: ISCCP TOTAL CLOUD AREA | (144, 192) |  |
+| 50 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 51 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 52 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 53 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 54 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 55 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 56 | field30 | COSP: ISCCP CTP-TAU HISTOGRAM | (7, 144, 192) | 0-1 |
+| 57 | field30 | COSP: CALIPSO LOW-LEVEL CLOUD | (144, 192) | 0-1 |
+| 58 | field30 | COSP: CALIPSO MID-LEVEL CLOUD | (144, 192) | 0-1 |
+| 59 | field30 | COSP: CALIPSO HIGH-LEVEL CLOUD | (144, 192) | 0-1 |
+| 60 | field30 | COSP: CALIPSO TOTAL CLOUD FRACTION | (144, 192) | 0-1 |
+| 61 | unspecified | COSP: PARASOL TOA REFLECTANCE | (5, 144, 192) |  |
+| 62 | field30 | COSP: CALIPSO CLOUD AREA 40 CSAT LVS | (40, 144, 192) | 0-1 |
+| 63 | unspecified | LARGE SCALE LIQUID WATER PATH kg/m2 | (144, 192) |  |
+| 64 | unspecified | LARGE SCALE ICE WATER PATH kg/m2 | (144, 192) |  |
+| 65 | unspecified | CONV. CORE LIQUID WATER PATH kg/m2 | (144, 192) |  |
+| 66 | unspecified | CONVECTIVE CORE ICE WATER PATH kg/m2 | (144, 192) |  |
+| 67 | unspecified | L-S LIQ WEIGHTED EFFECTIVE DIMENSION | (85, 144, 192) |  |
+| 68 | unspecified | L-S ICE WEIGHTED EFFECTIVE DIMENSION | (85, 144, 192) |  |
+| 69 | unspecified | LW DOWN OVER ICE, WGHTD (aggr)(W/m2) | (144, 192) |  |
+| 70 | unspecified | UKCA 3D AEROSOL EXTINCTION | (85, 144, 192) |  |
+| 71 | unspecified | UKCA 3D AEROSOL EXTINCTION | (85, 144, 192) |  |
+| 72 | unspecified | UKCA 3D AEROSOL EXTINCTION | (85, 144, 192) |  |
+| 73 | unspecified | UKCA 3D AEROSOL EXTINCTION | (85, 144, 192) |  |
+| 74 | unspecified | UKCA 3D AEROSOL EXTINCTION | (85, 144, 192) |  |
+| 75 | unspecified | UKCA 3D AEROSOL EXTINCTION | (85, 144, 192) |  |
+| 76 | unspecified | CLASSIC 3D AEROSOL EXTINCTION | (85, 144, 192) |  |
+| 77 | unspecified | CLASSIC 3D AEROSOL EXTINCTION | (85, 144, 192) |  |
+| 78 | unspecified | CLASSIC 3D AEROSOL EXTINCTION | (85, 144, 192) |  |
+| 79 | unspecified | CLASSIC 3D AEROSOL EXTINCTION | (85, 144, 192) |  |
+| 80 | unspecified | CLASSIC 3D AEROSOL EXTINCTION | (85, 144, 192) |  |
+| 81 | unspecified | CLASSIC 3D AEROSOL EXTINCTION | (85, 144, 192) |  |
+| 82 | field1097 | EAST. FORCE FROM SPECTRAL GW P LEVS | (19, 145, 192) |  |
+| 83 | field1097 | EAST. FORCE FROM SPECTRAL GW P LEVS | (39, 145) |  |
+| 84 | field1099 | U-ACCEL FROM SATURATED STRESS P LEVS | (19, 145, 192) |  |
+| 85 | u | 10 METRE WIND U-COMP | (144, 192) | m s-1 |
+| 86 | v | 10 METRE WIND V-COMP | (145, 192) | m s-1 |
+| 87 | sh | SURFACE SENSIBLE  HEAT FLUX     W/M2 | (144, 192) | W m-2 |
+| 88 | field184 | SURFACE TOTAL MOISTURE FLUX  KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 89 | field183 | 10 METRE WIND SPEED ON C GRID | (144, 192) |  |
+| 90 | lh | SURFACE LATENT HEAT FLUX        W/M2 | (144, 192) | W m-2 |
+| 91 | temp | TEMPERATURE AT 1.5M | (144, 192) | K |
+| 92 | q | SPECIFIC HUMIDITY  AT 1.5M | (144, 192) | kg kg-1 |
+| 93 | rh | RELATIVE HUMIDITY AT 1.5M | (144, 192) |  |
+| 94 | field17 | DEWPOINT AT 1.5M (K) | (144, 192) | K |
+| 95 | field1520 | SURFACE SENSIBLE HEAT FLUX ON TILES | (9, 144, 192) | W m-2 |
+| 96 | field1526 | EVAP FROM SOIL SURF : RATE   KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 97 | field1527 | EVAP FROM CANOPY : RATE      KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 98 | field1528 | SUBLIM. SURFACE (GBM) : RATE KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 99 | temp | SURFACE TEMP ON TILES              K | (9, 144, 192) | K |
+| 100 | field1893 | SURFACE TILE FRACTIONS | (9, 144, 192) |  |
+| 101 | field1894 | LEAF AREA INDICES ON PFTS | (5, 144, 192) |  |
+| 102 | field1895 | CANOPY HEIGHT ON PFTS | (5, 144, 192) |  |
+| 103 | temp | 1.5M TEMPERATURE OVER TILES | (144, 192) | K |
+| 104 | temp | 1.5M TEMPERATURE OVER TILES | (144, 192) | K |
+| 105 | temp | 1.5M TEMPERATURE OVER TILES | (144, 192) | K |
+| 106 | temp | 1.5M TEMPERATURE OVER TILES | (144, 192) | K |
+| 107 | temp | 1.5M TEMPERATURE OVER TILES | (144, 192) | K |
+| 108 | temp | 1.5M TEMPERATURE OVER TILES | (144, 192) | K |
+| 109 | temp | 1.5M TEMPERATURE OVER TILES | (144, 192) | K |
+| 110 | temp | 1.5M TEMPERATURE OVER TILES | (144, 192) | K |
+| 111 | temp | 1.5M TEMPERATURE OVER TILES | (144, 192) | K |
+| 112 | lh | SURFACE LATENT HEAT FLUX ON TILES | (9, 144, 192) | W m-2 |
+| 113 | co2 | SUBLIMATION MOISTURE FLUX ON TILES | (9, 144, 192) | kg kg-1 |
+| 114 | olr | TOA OUTGOING LW RAD AFTER B.LAYER | (144, 192) | W m-2 |
+| 115 | evap | LAND MEAN POTENTIAL EVAPORATION | (144, 192) | kg m-2 |
+| 116 | solar | SURFACE NET SW RADIATION ON TILES | (9, 144, 192) | W m-2 |
+| 117 | olr | SURFACE UP LW RADIATION ON TILES | (9, 144, 192) | W m-2 |
+| 118 | ilr | SURFACE DOWN LW RADIATION ON TILES | (9, 144, 192) | W m-2 |
+| 119 | field202 | FRACTION OF LAND | (144, 192) | W m-2 |
+| 120 | unspecified | TOTAL DUST DEPOSITION FLUX KG/M2/S | (144, 192) |  |
+| 121 | field1025 | X-COMP SURFACE BL STRESS | (144, 192) |  |
+| 122 | field1026 | Y-COMP SURFACE BL STRESS | (145, 192) |  |
+| 123 | field1020 | BL MOMENTUM DIFFUSION | (50, 144, 192) |  |
+| 124 | field1021 | BL HEAT DIFFUSION | (50, 144, 192) |  |
+| 125 | unspecified | LW UP OVER ICE, WEIGHTED(aggr)(W/m2) | (144, 192) |  |
+| 126 | unspecified | SENS. HF OVER ICE, WGTED(aggr)(W/m2) | (144, 192) |  |
+| 127 | unspecified | TSTAR OVER ICE, WEIGHTED(aggr)(K) | (144, 192) |  |
+| 128 | field1528 | SEA AND SEA ICE DRAG COEFFICIENT | (144, 192) | kg m-2 s-1 |
+| 129 | unspecified | TRANSPIRATION GRIDBOX MEAN | (144, 192) |  |
+| 130 | cvrain | CONVECTIVE RAINFALL RATE     KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 131 | cvsnow | CONVECTIVE SNOWFALL RATE     KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 132 | rain | TOTAL RAINFALL RATE: LS+CONV KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 133 | snow | TOTAL SNOWFALL RATE: LS+CONV KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 134 | precip | TOTAL PRECIPITATION RATE     KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 135 | omega | UPDRAUGHT MASS FLUX (Pa/s) | (85, 144, 192) | Pa s-1 |
+| 136 | omega | DOWNDRAUGHT MASS FLUX (PA/S) | (85, 144, 192) | Pa s-1 |
+| 137 | unspecified | DEEP CONVECTION INDICATOR | (144, 192) |  |
+| 138 | field1598 | SHALLOW CONVECTION INDICATOR | (144, 192) |  |
+| 139 | field197 | LAND SNOW MELT HEAT FLUX        W/M2 | (144, 192) | W m-2 |
+| 140 | sm | SOIL MOISTURE CONTENT IN A LAYER | (4, 144, 192) | kg m-2 |
+| 141 | soiltemp | DEEP SOIL TEMP. AFTER HYDROLOGY DEGK | (4, 144, 192) | K |
+| 142 | field1385 | UNFROZEN SOIL MOISTURE FRACTION | (4, 144, 192) |  |
+| 143 | field1386 | FROZEN SOIL MOISTURE FRACTION | (4, 144, 192) |  |
+| 144 | field1531 | CANOPY THROUGHFALL RATE      KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 145 | field1532 | SURFACE RUNOFF RATE          KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 146 | field1533 | SUB-SURFACE RUNOFF RATE      KG/M2/S | (144, 192) | kg m-2 s-1 |
+| 147 | temp | SNOW AMOUNT ON TILES           KG/M2 | (9, 144, 192) |  |
+| 148 | temp | SNOW MELT RATE ON TILES      KG/M2/S | (9, 144, 192) |  |
+| 149 | field1537 | SURFACE WETLAND FRACTION | (144, 192) |  |
+| 150 | field1537 | MEAN WATER TABLE DEPTH            M | (144, 192) |  |
+| 151 | field1537 | CH4 WETLAND FLX(NPP) KG C/M2/S | (144, 192) |  |
+| 152 | unspecified | Stash code = 8376 | (9, 144, 192) |  |
+| 153 | unspecified | TILED SNOW MASS BALANCE KG/M2/S | (9, 144, 192) |  |
+| 154 | unspecified | TILED SNOW TOTAL MELT RATE KG/M2/S | (9, 144, 192) |  |
+| 155 | unspecified | TILED SNOW TOTAL REFREEZE KG/M2/S | (9, 144, 192) |  |
+| 156 | unspecified | TILED SNOW NET RUNOFF       KG/M2/S | (9, 144, 192) |  |
+| 157 | field1645 | TOTAL DUST CONC (microg/m3) | (85, 144, 192) | microg m-3 |
+| 158 | p | PRESSURE AT MEAN SEA LEVEL | (144, 192) | Pa |
+| 159 | omega | OMEGA ON THETA LEVELS (C GRID) | (85, 144, 192) | Pa s-1 |
+| 160 | unspecified | U*U*rho_dry*dr X1.E-5         kg/s2 | (85, 144, 192) |  |
+| 161 | unspecified | U*V*rho_dry*dr X1.E-5         kg/s2 | (85, 144, 192) |  |
+| 162 | unspecified | U*T*rho_dry*dr X1.E-5        kgK/ms | (85, 144, 192) |  |
+| 163 | unspecified | V*V*rho_dry*dr X1.E-5         kg/s2 | (85, 144, 192) |  |
+| 164 | unspecified | V*T*rho_dry*dr X1.E-5        kgK/ms | (85, 144, 192) |  |
+| 165 | unspecified | T*T*rho_dry*dr X1.E-5      kgK2/m2 | (85, 144, 192) |  |
+| 166 | temp | T AT EOT ON MODEL LEVELS | (85, 144, 192) | K |
+| 167 | rh | RH on model levels at end timestep | (85, 144, 192) |  |
+| 168 | unspecified | DRY MASS WEIGHTING MODEL LEV  KG/M2 | (85, 144, 192) |  |
+| 169 | u | U COMPNT OF WIND ON P LEV/UV GRID | (19, 145, 192) | m s-1 |
+| 170 | u | U COMPNT OF WIND ON P LEV/UV GRID | (27, 145, 192) | m s-1 |
+| 171 | u | U COMPNT OF WIND ON P LEV/UV GRID | (39, 145) | m s-1 |
+| 172 | u | U COMPNT OF WIND ON P LEV/UV GRID | (7, 145, 192) | m s-1 |
+| 173 | v | V COMPNT OF WIND ON P LEV/UV GRID | (19, 145, 192) | m s-1 |
+| 174 | v | V COMPNT OF WIND ON P LEV/UV GRID | (27, 145, 192) | m s-1 |
+| 175 | v | V COMPNT OF WIND ON P LEV/UV GRID | (39, 145) | m s-1 |
+| 176 | v | V COMPNT OF WIND ON P LEV/UV GRID | (7, 145, 192) | m s-1 |
+| 177 | temp | TEMPERATURE ON P LEV/T GRID        | (19, 144, 192) | K |
+| 178 | temp | TEMPERATURE ON P LEV/T GRID        | (27, 144, 192) | K |
+| 179 | q | SPECIFIC HUMIDITY ON P LEV/T GRID  | (19, 144, 192) | kg kg-1 |
+| 180 | q | SPECIFIC HUMIDITY ON P LEV/T GRID  | (27, 144, 192) | kg kg-1 |
+| 181 | q | SPECIFIC HUMIDITY ON P LEV/T GRID  | (7, 144, 192) | kg kg-1 |
+| 182 | rh | RELATIVE HUMIDITY ON P LEV/T GRID  | (19, 144, 192) |  |
+| 183 | ht | GEOPOTENTIAL HEIGHT ON P LEV/T GRID| (19, 144, 192) | m |
+| 184 | ht | GEOPOTENTIAL HEIGHT ON P LEV/T GRID| (27, 144, 192) | m |
+| 185 | omega | OMEGA ON P LEV/T GRID              | (19, 144, 192) | Pa s-1 |
+| 186 | psag | HEAVYSIDE FN ON P LEV/UV GRID | (19, 145, 192) | 0-1 |
+| 187 | psag | HEAVYSIDE FN ON P LEV/UV GRID | (27, 145, 192) | 0-1 |
+| 188 | psag | HEAVYSIDE FN ON P LEV/UV GRID | (39, 145) | 0-1 |
+| 189 | psag | HEAVYSIDE FN ON P LEV/UV GRID | (7, 145, 192) | 0-1 |
+| 190 | psag | HEAVYSIDE FN ON P LEV/T GRID       | (19, 144, 192) | 0-1 |
+| 191 | psag | HEAVYSIDE FN ON P LEV/T GRID       | (27, 144, 192) | 0-1 |
+| 192 | psag | HEAVYSIDE FN ON P LEV/T GRID       | (7, 144, 192) | 0-1 |
+| 193 | field1075 | RESIDUAL MN MERID. CIRC. VSTARBAR | (39, 145) |  |
+| 194 | field1076 | RESIDUAL MN MERID. CIRC. WSTARBAR | (39, 145) |  |
+| 195 | field1077 | ELIASSEN-PALM FLUX (MERID. COMPNT) | (39, 145) |  |
+| 196 | field1078 | ELIASSEN-PALM FLUX (VERT. COMPNT) | (39, 145) |  |
+| 197 | field1079 | DIVERGENCE OF ELIASSEN-PALM FLUX | (39, 145) |  |
+| 198 | unspecified | dry mass col int u*gz per unit area | (144, 192) |  |
+| 199 | unspecified | dry mass col int v*gz per unit area | (144, 192) |  |
+| 200 | unspecified | dry mass col int u*T  per unit area | (144, 192) |  |
+| 201 | unspecified | dry mass col int v*T  per unit area | (144, 192) |  |
+| 202 | unspecified | dry mass col int u*q  per unit area | (144, 192) |  |
+| 203 | unspecified | dry mass col int v*q  per unit area | (144, 192) |  |
+| 204 | unspecified | TOTAL COLUMN Q (WATER VAPOUR PATH) | (144, 192) |  |
+| 205 | unspecified | TOTAL MOISTURE FLUX U  RHO GRID | (144, 192) |  |
+| 206 | q | SPECIFIC HUMIDITY AFTER TIMESTEP | (85, 144, 192) | kg kg-1 |
+| 207 | temp | SURFACE TEMPERATURE AFTER TIMESTEP | (144, 192) | K |
+| 208 | iceconc | FRAC OF SEA ICE IN SEA AFTER TSTEP | (144, 192) | 0-1 |
+| 209 | ht | OROGRAPHY (/STRAT LOWER BC) | (144, 192) | m |
+| 210 | p | PRESSURE AT RHO LEVELS AFTER TS | (86, 144, 192) | Pa |
+| 211 | p | PRESSURE AT THETA LEVELS AFTER TS | (85, 144, 192) | Pa |
+| 212 | p | SURFACE PRESSURE AFTER TIMESTEP | (144, 192) | Pa |
+| 213 | unspecified | H2SO4 Nucleation-sol mode (kgm^-3) | (85, 144, 192) |  |
+| 214 | unspecified | H2SO4 Aitken-sol mode (kgm^-3) | (85, 144, 192) |  |
+| 215 | unspecified | H2SO4 accumulation-sol mode (kgm^-3) | (85, 144, 192) |  |
+| 216 | unspecified | H2SO4 coarse-sol mode (kgm^-3) | (85, 144, 192) |  |
+| 217 | unspecified | Sea-salt accumln-sol mode (kgm^-3) | (85, 144, 192) |  |
+| 218 | unspecified | Sea-salt coarse-sol mode (kgm^-3) | (85, 144, 192) |  |
+| 219 | unspecified | Number  Nucleation-sol mode (m^-3) | (85, 144, 192) |  |
+| 220 | unspecified | Number Aitken-sol mode (m^-3) | (85, 144, 192) |  |
+| 221 | unspecified | Number accumulation-sol mode (m^-3) | (85, 144, 192) |  |
+| 222 | unspecified | Number  coarse-sol mode (m^-3) | (85, 144, 192) |  |
+| 223 | unspecified | Number  Aitken-insol mode (m^-3) | (85, 144, 192) |  |
+| 224 | unspecified | Number coarse-insol mode (m^-3) | (85, 144, 192) |  |
+| 225 | unspecified | Total aerosol H2SO4 load (kgm^-2) | (144, 192) |  |
+| 226 | unspecified | Total aerosol Sea-salt load (kgm^-2) | (144, 192) |  |
+| 227 | field3855 | UKCA Theta Grid Cell Volume (m^3) | (85, 144, 192) |  |
