@@ -1,8 +1,1 @@
 |**PP#** |  **variable name**  |  **long name** | **dims** | **units** |
-| 1 | temp | TEMPERATURE AT 1.5M | (90, 144, 192) | K |
-| 2 | temp | TEMPERATURE AT 1.5M | (90, 144, 192) | K |
-| 3 | olr | TOA OUTGOING LW RAD AFTER B.LAYER | (90, 144, 192) | W m-2 |
-| 4 | precip | TOTAL PRECIPITATION RATE     KG/M2/S | (90, 144, 192) | kg m-2 s-1 |
-| 5 | u | U COMPNT OF WIND ON P LEV/UV GRID | (90, 3, 145, 192) | m s-1 |
-| 6 | v | V COMPNT OF WIND ON P LEV/UV GRID | (90, 3, 145, 192) | m s-1 |
-| 7 | temp | SURFACE TEMPERATURE AFTER TIMESTEP | (90, 144, 192) | K |
