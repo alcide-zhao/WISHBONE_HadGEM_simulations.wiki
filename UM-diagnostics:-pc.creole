@@ -1,3 +1,4 @@
+|**PP#** |  **variable name**  |  **long name**  | **units** |
 | 1 | ht | GEOPOTENTIAL HEIGHT ON P LEV/P GRID | m |
 | 2 | p | PRESSURE AT MEAN SEA LEVEL | Pa |
 | 3 | u | U COMPNT OF WIND ON P LEV/UV GRID | m s-1 |
