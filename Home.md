@@ -1,4 +1,4 @@
-Welcome to the HadGEM_GC31 wiki!
+Welcome to the WISHBONE project HadGEM simulations wiki 
 
 The pages here document diagnostics output from the HadGEM GC3.1 model which is the one used for CMIP6. 
 It is customised for the WISHBONE project. 
